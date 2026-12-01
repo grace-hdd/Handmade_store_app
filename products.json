@@ -1,0 +1,14 @@
+{
+  "products": [
+    {"id": 1, "title": "Turquoise Bead Necklace", "description": "Hand-strung necklace made with natural turquoise beads.", "price": 28.00, "thumbnail": "https://raw.githubusercontent.com/grace-hdd/Handmade_store_app/main/images/turquoise-necklace.jpg", "category": "jewelry"},
+    {"id": 2, "title": "Pearl Drop Earrings", "description": "Handmade silver earrings with freshwater pearls.", "price": 18.50, "thumbnail": "https://raw.githubusercontent.com/grace-hdd/Handmade_store_app/main/images/pearl-drop-earrings.jpg", "category": "jewelry"},
+    {"id": 3, "title": "Pink Beaded Anklet", "description": "Soft pink anklet woven by hand from glass seed beads.", "price": 10.00, "thumbnail": "https://raw.githubusercontent.com/grace-hdd/Handmade_store_app/main/images/pink-beaded-anklet.jpg", "category": "jewelry"},
+    {"id": 4, "title": "Loom-Woven Seed Bead Bracelet", "description": "Orange and silver zigzag bracelet woven bead by bead on a loom.", "price": 15.00, "thumbnail": "https://raw.githubusercontent.com/grace-hdd/Handmade_store_app/main/images/loom-bead-bracelet.jpg", "category": "jewelry"},
+    {"id": 5, "title": "Evil Eye Braided Bracelet", "description": "Colorful braided bracelet with a blue glass evil eye bead.", "price": 9.00, "thumbnail": "https://raw.githubusercontent.com/grace-hdd/Handmade_store_app/main/images/evil-eye-bracelet.png", "category": "jewelry"},
+    {"id": 6, "title": "Red Bead Friendship Bracelet", "description": "Adjustable red cord bracelet with hand-strung red beads.", "price": 8.00, "thumbnail": "https://raw.githubusercontent.com/grace-hdd/Handmade_store_app/main/images/red-bead-bracelet.png", "category": "jewelry"},
+    {"id": 7, "title": "Pearl Beaded Clutch", "description": "Elegant clutch covered in hand-sewn pearl beads.", "price": 72.00, "thumbnail": "https://raw.githubusercontent.com/grace-hdd/Handmade_store_app/main/images/pearl-beaded-clutch.jpg", "category": "beaded bags"},
+    {"id": 8, "title": "Crested Crane Beaded Handbag", "description": "Bright handbag fully hand-beaded with a crested crane design.", "price": 55.00, "thumbnail": "https://raw.githubusercontent.com/grace-hdd/Handmade_store_app/main/images/crested-crane-handbag.jpg", "category": "beaded bags"},
+    {"id": 9, "title": "Rose Garden Beaded Pouch", "description": "Small pouch beaded with roses, flowers and a little house.", "price": 48.00, "thumbnail": "https://raw.githubusercontent.com/grace-hdd/Handmade_store_app/main/images/rose-garden-pouch.jpg", "category": "beaded bags"},
+    {"id": 10, "title": "Floral Beaded Drawstring Bag", "description": "Vintage-style drawstring bag with a hand-beaded floral pattern.", "price": 60.00, "thumbnail": "https://raw.githubusercontent.com/grace-hdd/Handmade_store_app/main/images/floral-drawstring-bag.jpg", "category": "beaded bags"}
+  ]
+}
