@@ -38,11 +38,14 @@ Packages: `flutter_riverpod`, `http`, `firebase_core`, `firebase_auth`, `cloud_f
    flutterfire configure
    ```
 3. For Android, add your SHA-1 key to the Firebase project.
-4. Run the app:
+4. Run the app in the browser:
    ```bash
    flutter pub get
-   flutter run
+   flutter run -d web-server --web-port 8080 --web-hostname 0.0.0.0 --release
    ```
+   Wait until the terminal says `lib/main.dart is being served at http://0.0.0.0:8080`, then open **http://localhost:8080** in Chrome. If an old version shows, press **Ctrl+Shift+R**.
+
+   > **Note (WSL):** plain `flutter run` fails with "Failed to launch browser" because it can't open Windows Chrome from WSL. Use the command above instead.
 
 ## Tests
 
