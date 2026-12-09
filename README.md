@@ -32,13 +32,8 @@ Packages: `flutter_riverpod`, `http`, `firebase_core`, `firebase_auth`, `cloud_f
 ## Setup
 
 1. Create a Firebase project and turn on **Google** sign-in (Authentication) and **Cloud Firestore**.
-2. Connect the app to Firebase. This replaces the placeholder `lib/firebase_options.dart`:
-   ```bash
-   dart pub global activate flutterfire_cli
-   flutterfire configure
-   ```
-3. For Android, add your SHA-1 key to the Firebase project.
-4. Run the app in the browser:
+2. Connect the app to Firebase. In the Firebase console, add a **Web app** (`</>` icon), copy the `firebaseConfig` values it shows, and put them into [`lib/firebase_options.dart`](lib/firebase_options.dart). This project is already set up this way for the web.
+3. Run the app in the browser:
    ```bash
    flutter pub get
    flutter run -d web-server --web-port 8080 --web-hostname 0.0.0.0 --release
